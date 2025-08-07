@@ -1,0 +1,31 @@
+body{
+    background-color: aquamarine;
+}
+.call_me{
+    background-color: rgb(223, 147, 33);
+}
+.viewcv{
+        background-color: blueviolet;
+}  
+
+.past-work{
+    background-color: bisque;
+}
+
+#intro{
+    background-color: blanchedalmond;
+}
+#name{
+    background-color: aquamarine;
+}
+ul .keen-eye{
+    background-color: blueviolet;
+}
+
+.here,.five{
+    background-color: rgb(68, 26, 93);
+}
+
+li.deliver{
+    background-color: azure;
+}
